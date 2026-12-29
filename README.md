@@ -3,12 +3,6 @@
   <img src="https://www.gitskins.com/api/section/pixel-room?username=thegr8arin&mode=dark&v=2026-11-11" width="100%" alt="Aryan Arora's pixel studio" />
 </picture></a>
 
-<div align="center">
-  <img src="https://trophygithubreadmelang.cybee.dpdns.org/?username=thegr8Arin&theme=radical&no-frame=false&no-bg=true&margin-w=4" alt="trophy" />
-</div>
-
-<a href="https://github.com/thegr8arin">GitHub</a> · <a href="https://peppeble.xyz">Website</a> · <a href="https://x.com/thegr8Arin">X</a>
-
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/studio-about?username=thegr8arin&mode=light&v=2026-11-11" />
   <img src="https://www.gitskins.com/api/section/studio-about?username=thegr8arin&mode=dark&v=2026-11-11" width="100%" alt="About Aryan Arora: 18 | Founder Of @Peppeble" />
