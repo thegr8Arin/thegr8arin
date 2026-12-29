@@ -18,6 +18,10 @@
   <img src="https://www.gitskins.com/api/section/pixel-header?username=thegr8arin&title=%3E+Projects&mode=dark&v=2026-11-11" width="100%" alt="Projects" />
 </picture>
 
+<div align="center">
+  <img src="https://trophygithubreadmelang.cybee.dpdns.org/?username=thegr8Arin&theme=radical&no-frame=false&no-bg=true&margin-w=4" alt="trophy" />
+</div>
+
 <a href="https://github.com/thegr8Arin/SAND"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-card?username=thegr8arin&i=0&r=SAND&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pixel-card?username=thegr8arin&i=0&r=SAND&mode=dark&v=2026-11-11" width="49%" alt="SAND: A native macOS desktop pet that answers questions, reacts to windows and helps navigate apps and websites. Built with Swift and AppKit." /></picture></a>
 
 <picture>
