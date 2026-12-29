@@ -13,7 +13,10 @@
   <img src="https://www.gitskins.com/api/section/pixel-hud?username=thegr8arin&mode=dark&v=2026-11-11" width="100%" alt="Commits, pull requests, stars and best streak" />
 </picture>
 
-
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-header?username=thegr8arin&title=%3E+Trophies&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pixel-header?username=thegr8arin&title=%3E+Trophies&mode=dark&v=2026-11-11" width="100%" alt="Trophies" />
+</picture>
 
 <div align="center">
   <img src="https://trophygithubreadmelang.cybee.dpdns.org/?username=thegr8Arin&theme=radical&no-frame=false&no-bg=true&margin-w=4" alt="trophy" />
