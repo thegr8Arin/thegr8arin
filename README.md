@@ -26,6 +26,14 @@
 
 <a href="https://github.com/thegr8Arin/SAND"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-card?username=thegr8arin&i=0&r=SAND&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pixel-card?username=thegr8arin&i=0&r=SAND&mode=dark&v=2026-11-11" width="49%" alt="SAND: A native macOS desktop pet that answers questions, reacts to windows and helps navigate apps and websites. Built with Swift and AppKit." /></picture></a>
 
+<p align="center">
+  <img src="https://media3.giphy.com/media/ln7z2eWriiQAllfVcn/200w.webp" width="100">
+   <img src="https://i.giphy.com/media/LMt9638dO8dftAjtco/200.webp" width="100">
+   <img src="https://i.giphy.com/media/eNAsjO55tPbgaor7ma/200w.webp" width="100">
+   <img src="https://i.giphy.com/media/KzJkzjggfGN5Py6nkT/200.webp" width="100">
+   <img src="https://i.giphy.com/media/IdyAQJVN2kVPNUrojM/200.webp" width="100"><br>
+</p>
+
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/studio-log?username=thegr8arin&mode=light&v=2026-11-11" />
   <img src="https://www.gitskins.com/api/section/studio-log?username=thegr8arin&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
@@ -36,13 +44,7 @@
 
 ---
 
-<p align="center">
-  <img src="https://media3.giphy.com/media/ln7z2eWriiQAllfVcn/200w.webp" width="100">
-   <img src="https://i.giphy.com/media/LMt9638dO8dftAjtco/200.webp" width="100">
-   <img src="https://i.giphy.com/media/eNAsjO55tPbgaor7ma/200w.webp" width="100">
-   <img src="https://i.giphy.com/media/KzJkzjggfGN5Py6nkT/200.webp" width="100">
-   <img src="https://i.giphy.com/media/IdyAQJVN2kVPNUrojM/200.webp" width="100"><br>
-</p>
+
 
 
 ## 🛠️ **Tech Stack**
