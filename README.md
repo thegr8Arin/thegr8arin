@@ -5,8 +5,7 @@
 </div>
 
 <picture>
-‹source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-room?
-username=thegr8arin&mode=light&v=2026-11-11" />
+‹source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-room?username=thegr8arin&mode=light&v=2026-11-11" />
 <img src="https://www.gitskins.com/api/section/pixel-room?
 username=thegr8arin&mode=dark&v=2026-11-11" width="100%' alt="Aryan Arora's pixel studio'
 />
