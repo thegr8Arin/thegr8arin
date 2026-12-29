@@ -4,18 +4,41 @@
   <img src="https://trophygithubreadmelang.cybee.dpdns.org/?username=thegr8Arin&theme=radical&no-frame=false&no-bg=true&margin-w=4" alt="trophy" />
 </div>
 
-<picture>
+
+---
+
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=thegr8arin"><picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-room?username=thegr8arin&mode=light&v=2026-11-11" />
   <img src="https://www.gitskins.com/api/section/pixel-room?username=thegr8arin&mode=dark&v=2026-11-11" width="100%" alt="Aryan Arora's pixel studio" />
+</picture></a>
+
+<sub>The window shows the weather in India, Delhi right now. The monitor scrolls my latest commits; the shelf holds a book for each language I write.</sub>
+
+<a href="https://github.com/thegr8arin">GitHub</a> · <a href="https://peppeble.xyz">Website</a> · <a href="https://x.com/thegr8Arin">X</a>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/studio-about?username=thegr8arin&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/studio-about?username=thegr8arin&mode=dark&v=2026-11-11" width="100%" alt="About Aryan Arora: 18 | Founder Of @Peppeble" />
 </picture>
 
----
----
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-hud?username=thegr8arin&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pixel-hud?username=thegr8arin&mode=dark&v=2026-11-11" width="100%" alt="Commits, pull requests, stars and best streak" />
+</picture>
 
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=thegr8arin&theme=radical&hide_border=true&background=0D1117&border=6366F1" alt="GitHub Streak" />
-</div>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-header?username=thegr8arin&title=%3E+Projects&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pixel-header?username=thegr8arin&title=%3E+Projects&mode=dark&v=2026-11-11" width="100%" alt="Projects" />
+</picture>
 
+<a href="https://github.com/thegr8Arin/SAND"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-card?username=thegr8arin&i=0&r=SAND&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pixel-card?username=thegr8arin&i=0&r=SAND&mode=dark&v=2026-11-11" width="49%" alt="SAND: A native macOS desktop pet that answers questions, reacts to windows and helps navigate apps and websites. Built with Swift and AppKit." /></picture></a>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/studio-log?username=thegr8arin&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/studio-log?username=thegr8arin&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
+
+<sub>Pixel Studio · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=thegr8arin">GitSkins</a></sub>
 
 
 ---
@@ -28,8 +51,6 @@
    <img src="https://i.giphy.com/media/IdyAQJVN2kVPNUrojM/200.webp" width="100"><br>
 </p>
 
-
----
 
 ## 🛠️ **Tech Stack**
 
@@ -58,57 +79,6 @@
   <img src="https://img.shields.io/badge/Adobe%20Photoshop-31A8FF?style=for-the-badge&logo=adobe%20photoshop&logoColor=white" alt="Photoshop" />
   <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
 </div>
-
----
-
-## 🔗 **Connect With Me**
-
-<div align="center">
-  <a href="https://thegr8arin.xyz" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="mailto:hi@peppeble.xyz">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://twitter.com/thegr8arin" target="_blank">
-    <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" />
-  </a>
-  <a href="https://www.linkedin.com/in/thegr8arin" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://www.instagram.com/aryonarora" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-</div>
-
----
-
-## 📄 **Resume & Experience**
-
-<div align="center">
-  <a href="" target="_blank">
-    <img src="https://img.shields.io/badge/Resume-4285F4?style=for-the-badge&logo=read-the-docs&logoColor=white" alt="Resume" />
-  </a>
-</div>
-
----
-
-## 🎯 **Current Projects**
-
-<div align="center">
-  <a href="https://peppeble.xyz" target="_blank">
-    <img src="https://img.shields.io/badge/Peppeble-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Peppeble" />
-  </a>
-  <p><em>Founder & CEO - Building innovative solutions for the future</em></p>
-
-   <h3>🔭 Currently Working On</h3>
-  <a href="https://zentha.in" target="_blank">
-    <img src="https://img.shields.io/badge/Zentha.in-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Zentha.in" />
-  </a>
-  <p><em>Head Developer - Building the future of decentralized applications</em></p>
-</div>
-
----
 
 <div align="center">
   <h3>Thanks for visiting my profile!</h3>
