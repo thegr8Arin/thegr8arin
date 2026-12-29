@@ -26,6 +26,11 @@
 
 <a href="https://github.com/thegr8Arin/SAND"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-card?username=thegr8arin&i=0&r=SAND&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pixel-card?username=thegr8arin&i=0&r=SAND&mode=dark&v=2026-11-11" width="49%" alt="SAND: A native macOS desktop pet that answers questions, reacts to windows and helps navigate apps and websites. Built with Swift and AppKit." /></picture></a>
 
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-header?username=thegr8arin&title=%3E+Tech-Stack&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pixel-header?username=thegr8arin&title=%3E+Projects&mode=dark&v=2026-11-11" width="100%" alt="Projects" />
+</picture>
+
 <p align="center">
   <img src="https://media3.giphy.com/media/ln7z2eWriiQAllfVcn/200w.webp" width="100">
    <img src="https://i.giphy.com/media/LMt9638dO8dftAjtco/200.webp" width="100">
